@@ -3,152 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Balkan Dev Days 2027 — IT-конференция в Белграде</title>
-<meta name="description" content="Два дня, три трека, 40 докладов о frontend, backend и AI. 15–16 мая 2027, Белград.">
+<title>Balkan Dev Days 2027 — IT-конференция в Белграде, 15–16 мая</title>
+<meta name="description" content="Два дня, три трека и 40 докладов о frontend, backend и AI. Белград, Sava Centar, 15–16 мая 2027. Билеты от €89.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2309080F%22/%3E%3Cpath d=%22M8 22L14 10M18 22l6-12%22 stroke=%22%23A3E635%22 stroke-width=%223.4%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#07061A;--c1:#7C3AED;--c2:#22D3EE;--c3:#F472B6;--c4:#A3E635;--tx:#ECEBFF;--mut:#9894C2;--card:rgba(255,255,255,.05);--ln:rgba(255,255,255,.1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:800;margin:0;line-height:1;letter-spacing:-.02em}p{margin:0}a{color:inherit}
-.mono{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
-.w{max-width:1260px;margin:0 auto;padding:0 22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:16px 26px;font:600 15px Inter;cursor:pointer;text-decoration:none;color:#07061A;background:linear-gradient(90deg,var(--c2),var(--c4));transition:.2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(34,211,238,.3)}.btn.g{background:var(--card);color:var(--tx);border:1px solid var(--ln)}
-.mesh{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.mesh i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:mv 18s ease-in-out infinite alternate}
-@keyframes mv{to{transform:translate(80px,60px) scale(1.15)}}
-header{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px);background:rgba(7,6,26,.6);border-bottom:1px solid var(--ln)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
-.logo{font:800 16px Unbounded;text-decoration:none;display:flex;align-items:center;gap:10px}.logo i{width:30px;height:30px;border-radius:9px;background:conic-gradient(from 90deg,var(--c1),var(--c2),var(--c4),var(--c3),var(--c1))}
-.hd nav{display:flex;gap:26px;font-weight:500;font-size:15px}.hd nav a{text-decoration:none;color:var(--mut)}.hd nav a:hover{color:var(--tx)}
-.hero{padding-top:80px;padding-bottom:60px;text-align:center}
-.hero .mono{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--ln);border-radius:100px;padding:8px 16px;background:var(--card)}
-.hero .mono i{width:8px;height:8px;border-radius:50%;background:var(--c4);box-shadow:0 0 12px var(--c4)}
-.hero h1{font-size:clamp(46px,9vw,140px);margin:28px 0 20px}
-.hero h1 span{background:linear-gradient(90deg,var(--c2),var(--c1) 40%,var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:19px;color:var(--mut);max-width:620px;margin:0 auto 34px}
-.cd{display:flex;justify-content:center;gap:12px;margin:46px 0 0}
-.cd div{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:16px 10px;min-width:96px}.cd b{display:block;font:800 40px Unbounded;font-variant-numeric:tabular-nums}.cd span{font-size:12px;color:var(--mut)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:22px;overflow:hidden;margin-top:60px}
-.stats div{background:var(--bg);padding:26px}.stats b{font:800 38px Unbounded;display:block}.stats span{color:var(--mut);font-size:14px}
-section{padding:100px 0}
-.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px;flex-wrap:wrap}.sh h2{font-size:clamp(34px,5vw,64px)}
-/* спикеры */
-.spk{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.sp{background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:14px;cursor:pointer;transition:.25s;text-align:left;color:inherit;font:inherit}
-.sp:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.25)}
-.sp .ph{aspect-ratio:1;border-radius:16px;position:relative;overflow:hidden;margin-bottom:14px}.sp .ph svg{position:absolute;inset:0;width:100%;height:100%}.sp .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .4s,transform .6s}.sp:hover .ph img{filter:none;transform:scale(1.04)}.sp .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(124,58,237,.35),rgba(34,211,238,.15));mix-blend-mode:screen;transition:opacity .4s}.sp:hover .ph::after{opacity:0}
-.was{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;grid-template-rows:200px 200px;gap:12px;margin-top:16px}.was figure{margin:0;border-radius:22px;overflow:hidden;position:relative;border:1px solid var(--ln)}.was img{width:100%;height:100%;object-fit:cover;display:block}.was .w1{grid-row:span 2}.was .w4{grid-row:span 2}.was figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,10,20,.75);backdrop-filter:blur(6px);border:1px solid var(--ln);border-radius:100px;padding:6px 12px;font-size:13px}
-.sp h3{font-size:17px;font-weight:600}.sp p{color:var(--mut);font-size:13px;margin-top:4px}
-.trk{display:inline-block;border-radius:100px;padding:3px 10px;font:500 11px 'JetBrains Mono';text-transform:uppercase;color:#07061A}
-/* программа */
-.ptop{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
-.seg{display:flex;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:4px}.seg button{border:0;background:none;color:var(--mut);padding:10px 16px;border-radius:10px;font:600 14px Inter;cursor:pointer}.seg button.on{background:var(--tx);color:var(--bg)}
-.tf button{border:1px solid var(--ln);background:none;color:var(--tx);border-radius:100px;padding:8px 14px;font:500 13px Inter;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:0 4px 4px 0}.tf button i{width:8px;height:8px;border-radius:50%}.tf button.off{opacity:.35}
-.sl{display:grid;gap:8px}
-.ses{display:grid;grid-template-columns:110px 1fr auto;gap:20px;align-items:center;background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:18px 22px;border-left:4px solid var(--tc)}
-.ses .t{font:600 18px 'JetBrains Mono'}.ses .t small{display:block;font-size:12px;color:var(--mut)}
-.ses h3{font:600 18px Inter;letter-spacing:0}.ses p{color:var(--mut);font-size:14px;margin-top:4px}
-.star{width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:none;color:var(--tx);font-size:20px;cursor:pointer;transition:.2s}.star.on{background:var(--c4);color:#07061A;border-color:var(--c4)}
-.brk{text-align:center;color:var(--mut);font-size:14px;padding:10px;border:1px dashed var(--ln);border-radius:14px}
-.my{position:fixed;left:50%;bottom:18px;transform:translate(-50%,200%);visibility:hidden;background:var(--tx);color:var(--bg);border-radius:100px;padding:8px 8px 8px 20px;display:flex;gap:14px;align-items:center;z-index:40;transition:.4s;font-weight:600;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.5)}.my.op{transform:translate(-50%,0);visibility:visible}
-.my button{border:0;border-radius:100px;padding:10px 16px;background:var(--bg);color:var(--tx);font:600 14px Inter;cursor:pointer}
-/* билеты */
-.tix{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tk{background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden}
-.tk.hot{border:0;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--c2),var(--c1),var(--c3)) border-box;border:2px solid transparent}
-.tk h3{font-size:22px}.tk .p{font:800 50px Unbounded}.tk .p s{font:500 18px Inter;color:var(--mut);margin-left:8px}
-.tk ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;flex:1;color:#CFCDEA;font-size:15px}.tk li::before{content:"→ ";color:var(--c4)}
-.left{font-size:13px;color:var(--mut)}.left .bar{height:6px;background:var(--ln);border-radius:6px;margin-top:6px;overflow:hidden}.left .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--c3),var(--c1))}
-.wave{display:flex;gap:6px;margin-bottom:24px;flex-wrap:wrap}.wave div{flex:1;min-width:150px;border:1px solid var(--ln);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--mut)}.wave div.on{border-color:var(--c4);color:var(--tx);background:rgba(163,230,53,.08)}.wave b{display:block;color:var(--tx);font-size:15px}
-/* модалки */
-.ov{position:fixed;inset:0;z-index:60;background:rgba(3,2,12,.7);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}.ov.op{display:flex}
-.md{background:#120F2E;border:1px solid var(--ln);border-radius:26px;width:min(720px,100%);max-height:92vh;overflow:auto;padding:32px;position:relative}
-.md .x{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);background:none;color:var(--tx);font-size:18px;cursor:pointer}
-.md input,.md select{width:100%;background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px;color:var(--tx);font:400 15px Inter;outline:none}.md select option{background:#120F2E}.md input.err{border-color:var(--c3)}
-.qty{display:flex;align-items:center;gap:12px}.qty button{width:40px;height:40px;border-radius:12px;border:1px solid var(--ln);background:none;color:var(--tx);font-size:18px;cursor:pointer}
-.ticket{border-radius:22px;background:linear-gradient(135deg,var(--c1),#3B1C8C);padding:26px;display:grid;grid-template-columns:1fr auto;gap:20px;position:relative;margin-top:20px}
-.ticket::before,.ticket::after{content:"";position:absolute;right:120px;width:26px;height:26px;border-radius:50%;background:#120F2E}.ticket::before{top:-13px}.ticket::after{bottom:-13px}
-.qr{width:100px;height:100px;background:#fff;border-radius:10px;padding:8px;display:grid;grid-template-columns:repeat(9,1fr);gap:1px}.qr i{background:#07061A}.qr i.o{background:#fff}
-.faq details{border-bottom:1px solid var(--ln)}.faq summary{list-style:none;cursor:pointer;padding:22px 0;font:600 19px Inter;display:flex;justify-content:space-between;gap:20px}.faq summary::after{content:"+";font-size:24px;transition:.3s}.faq details[open] summary::after{transform:rotate(45deg)}.faq p{color:var(--mut);padding-bottom:22px;max-width:800px}
-.spons{display:flex;flex-wrap:wrap;gap:12px}.spons div{flex:1 1 180px;height:90px;border:1px solid var(--ln);border-radius:18px;display:grid;place-items:center;font:600 18px Unbounded;color:var(--mut);letter-spacing:.02em}
-footer{border-top:1px solid var(--ln);padding:30px 0;color:var(--mut);font-size:13px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.rv{opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:860px){.was{grid-template-columns:1fr 1fr;grid-template-rows:auto}.was figure{aspect-ratio:1}.was .w1,.was .w4{grid-row:auto;grid-column:1/-1;aspect-ratio:16/10}}
-@media(max-width:960px){.hd nav{display:none}.spk{grid-template-columns:1fr 1fr}.tix{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.ses{grid-template-columns:1fr auto;gap:8px 14px}.ses .t{grid-column:1/-1;display:flex;gap:10px;align-items:baseline}
- .stats b{font-size:26px}.stats div{padding:18px}.cd div{min-width:70px;padding:12px 6px}.cd b{font-size:26px}section{padding:70px 0}.md{padding:24px 18px}.ticket{grid-template-columns:1fr}.ticket::before,.ticket::after{display:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="mesh"><i style="width:520px;height:520px;background:#7C3AED;left:-120px;top:-100px"></i><i style="width:460px;height:460px;background:#22D3EE;right:-140px;top:120px;animation-delay:-6s;opacity:.35"></i><i style="width:420px;height:420px;background:#F472B6;left:30%;top:60%;animation-delay:-11s;opacity:.25"></i></div>
-<header><div class="w hd"><a class="logo" href="#"><i></i>BDD/27</a><nav><a href="#speakers">Спикеры</a><a href="#program">Программа</a><a href="#tickets">Билеты</a><a href="#faq">FAQ</a></nav><a class="btn" href="#tickets" style="padding:11px 18px;font-size:14px">Купить билет</a></div></header>
-<main>
-<div class="w hero"><span class="mono"><i></i>15–16 мая 2027 · Белград · Sava Centar</span><h1>Balkan<br><span>Dev Days</span></h1><p>Два дня, три трека и 40 докладов о frontend, backend и AI — от инженеров, которые строят продукты на Балканах и в Европе.</p>
-<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#tickets">Билеты от € 89</a><a class="btn g" href="#program">Программа</a></div>
-<div class="cd" id="cd"><div><b id="cdD">0</b><span>дней</span></div><div><b id="cdH">0</b><span>часов</span></div><div><b id="cdM">0</b><span>минут</span></div><div><b id="cdS">0</b><span>секунд</span></div></div>
-<div class="stats rv"><div><b>1 200+</b><span>участников</span></div><div><b>40</b><span>докладов</span></div><div><b>3</b><span>трека</span></div><div><b>14</b><span>стран</span></div></div></div>
+<div class="pl" aria-hidden="true"><div class="pl-t" id="plt"></div><div class="pl-big">BDD/27</div></div>
+<div class="k-bar"></div><div class="k-grain"></div>
 
-<section style="padding-top:0"><div class="w"><div class="sh"><h2 class="rv" style="font-size:clamp(26px,3vw,40px)">Как это было в 2026</h2></div>
-<div class="was"><figure class="w1 rv"><img src="img/p0.webp" alt="Зал на открытии" loading="lazy"><figcaption>Открытие · 1 100 человек</figcaption></figure><figure class="rv"><img src="img/p25.webp" alt="Зал сверху" loading="lazy"></figure><figure class="rv"><img src="img/p15.webp" alt="Микрофон" loading="lazy"><figcaption>Lightning talks</figcaption></figure><figure class="w4 rv"><img src="img/p22.webp" alt="Воркшоп" loading="lazy"><figcaption>Воркшопы</figcaption></figure><figure class="rv"><img src="img/p20.webp" alt="Код на экране" loading="lazy"><figcaption>Хакатон 24 ч</figcaption></figure><figure class="rv"><img src="img/p7.webp" alt="Кресла зала" loading="lazy"></figure></div>
-</div></section>
-<section id="speakers"><div class="w"><div class="sh"><h2 class="rv">Спикеры</h2><span class="mono rv" style="color:var(--mut)">Нажмите на спикера</span></div><div class="spk" id="spk"></div></div></section>
+<header class="hd" id="hd">
+ <a class="logo" href="#top">BDD<span>/27</span></a>
+ <nav><a href="#spk">Спикеры</a><a href="#prog">Программа</a><a href="#tix">Билеты</a><a href="#faq">FAQ</a></nav>
+ <button class="my" id="myB" type="button">★ Моё расписание <b id="myN">0</b></button>
+ <a class="btn" href="#tix" data-mag>Купить билет</a>
+</header>
 
-<section id="program" style="padding-top:0"><div class="w"><div class="sh"><h2 class="rv">Программа</h2></div>
-<div class="ptop"><div class="seg" id="day"><button class="on" data-d="0">15 мая</button><button data-d="1">16 мая</button></div><div class="tf" id="tf"></div></div><div class="sl" id="sl"></div></div></section>
+<main id="top">
+<section class="hero w">
+ <div>
+  <p class="ey">15–16 мая 2027 · Белград · Sava Centar</p>
+  <h1 aria-label="Balkan Dev Days 2027"><span class="ln1" style="display:block">Balkan</span><span class="l2" style="display:block">Dev Days</span><span class="l3" style="display:block">2027</span></h1>
+  <p class="ld">Два дня, три трека и 40 докладов о frontend, backend и AI — от инженеров, которые строят продукты на Балканах и в Европе.</p>
+  <div class="h-b"><a class="btn" href="#tix" data-mag>Билеты от €89</a><a class="btn o" href="#prog" data-mag>Программа</a></div>
+  <div class="cd" id="cd"><div><b>0</b><small>дней</small></div><div><b>0</b><small>часов</small></div><div><b>0</b><small>минут</small></div><div><b>0</b><small>секунд</small></div></div>
+ </div>
+ <div class="bdg-w" id="bw">
+  <svg class="lny" viewBox="0 0 400 800" aria-hidden="true"><path id="lny" d="M200 0L200 400" fill="none" stroke="#7C3AED" stroke-width="22" stroke-linecap="round"/><path id="lny2" d="M200 0L200 400" fill="none" stroke="#A3E635" stroke-width="3" stroke-dasharray="1 14" stroke-linecap="round"/></svg>
+  <div class="bdg" id="bdg" data-cur="Потяните">
+   <div class="bdg-in">
+    <div class="bdg-t"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><circle cx="250" cy="20" r="80" fill="#A3E635" opacity=".9"/><circle cx="40" cy="160" r="70" fill="#22D3EE" opacity=".8"/><path d="M0 110L300 40" stroke="#09080F" stroke-width="10" opacity=".3"/></svg><b>BDD/27</b></div>
+    <div class="bdg-b"><small>Участник</small><div class="nm" id="bnm">Ваше имя</div><div class="co" id="bco">Белград · 15–16 мая</div><div class="bdg-f"><span class="tr" id="btr">Standard</span><svg viewBox="0 0 21 21" id="bqr" shape-rendering="crispEdges"></svg></div></div>
+    <div class="gl" id="bgl"></div>
+   </div>
+  </div>
+  <div class="nmi"><input id="nmI" maxlength="28" placeholder="Впишите имя — и потяните бейдж" aria-label="Имя на бейдже"></div>
+ </div>
+</section>
 
-<section id="tickets" style="padding-top:0"><div class="w"><div class="sh"><h2 class="rv">Билеты</h2></div>
-<div class="wave rv"><div>Early bird<b>до 31 декабря</b></div><div class="on">Сейчас · волна 2<b>до 28 февраля</b></div><div>Волна 3<b>до 30 апреля</b></div><div>На входе<b>+40%</b></div></div>
-<div class="tix" id="tix"></div></div></section>
+<div class="mq" data-marquee data-speed="26"><div class="mq-t"><div>1 200+ участников<i></i>40 докладов<i></i>3 трека<i></i>14 стран<i></i>Хакатон 24 часа<i></i></div><div aria-hidden="true">1 200+ участников<i></i>40 докладов<i></i>3 трека<i></i>14 стран<i></i>Хакатон 24 часа<i></i></div></div></div>
 
-<section style="padding-top:0"><div class="w"><div class="sh"><h2 class="rv" style="font-size:clamp(26px,3vw,40px)">Партнёры</h2><a class="btn g" href="mailto:partners@bdd.example">Стать партнёром</a></div><div class="spons rv"><div>NORDA</div><div>cloudbit</div><div>Lumen.ai</div><div>PAYDAN</div><div>Kraken&nbsp;Labs</div></div></div></section>
+<section class="was" id="was">
+ <div class="sh w"><div><p class="ey">Как это было в 2026</p><h2 data-split>1 100 человек в одном зале</h2></div><p data-up>Тяните ленту — это фото прошлого года. В 2027 зал больше, а хакатон длится сутки.</p></div>
+ <div class="gal" id="gal">
+  <figure><img src="img/p0.webp" alt="Зал на открытии конференции"><figcaption>Открытие · 1 100 человек</figcaption></figure>
+  <figure><img src="img/p15.webp" alt="Микрофон на сцене"><figcaption>Lightning talks</figcaption></figure>
+  <figure><img src="img/p25.webp" alt="Аудитория во время доклада"><figcaption>Главный зал</figcaption></figure>
+  <figure><img src="img/p22.webp" alt="Разработчица за ноутбуком"><figcaption>Воркшопы</figcaption></figure>
+  <figure><img src="img/p20.webp" alt="Код на экране"><figcaption>Хакатон 24 ч</figcaption></figure>
+  <figure><img src="img/p7.webp" alt="Ряды кресел перед началом"><figcaption>09:00, за час до старта</figcaption></figure>
+ </div>
+</section>
 
-<section id="faq" style="padding-top:0"><div class="w faq"><div class="sh"><h2 class="rv">FAQ</h2></div>
-<details><summary>На каком языке доклады?</summary><p>Основной язык — английский. Трек «Frontend» во второй день идёт на русском, для остальных докладов есть синхронные субтитры в приложении.</p></details>
-<details><summary>Будут ли записи?</summary><p>Да, записи всех докладов доступны участникам с билетом Pro и Business через 2 недели после конференции.</p></details>
-<details><summary>Можно ли вернуть билет?</summary><p>До 1 апреля — полный возврат. После — можно бесплатно переоформить билет на коллегу.</p></details>
-<details><summary>Нужна ли виза в Сербию?</summary><p>Гражданам большинства стран СНГ виза не нужна для визита до 30 дней. Пришлём письмо-приглашение по запросу.</p></details></div></section>
+<section class="spk w" id="spk">
+ <div class="sh"><div><p class="ey">Спикеры</p><h2 data-split>Люди, которые это строят</h2></div><p data-up>Никаких евангелистов — только инженеры с продакшеном за плечами. Нажмите на спикера, чтобы увидеть доклады.</p></div>
+ <div class="sp-g" id="spg"></div>
+</section>
+
+<section class="pr" id="prog">
+ <div class="pr-h"><div><p class="ey">Программа · листайте</p><h2>Два дня по минутам</h2></div><div class="pr-f" id="prf"></div></div>
+ <div class="ph-l" id="phl"><b id="pht">15 мая · 09:30</b></div>
+ <div class="tlw"><div class="tl" id="tl"></div></div>
+</section>
+
+<section class="tx w" id="tix">
+ <div class="sh"><div><p class="ey">Билеты</p><h2 data-split>Цена растёт волнами</h2></div><p data-up>Сейчас идёт вторая волна. Чем раньше — тем дешевле, а после 30 апреля билеты только на входе.</p></div>
+ <div class="wv" id="wv"><div class="ps"><b>Early bird</b>до 31 декабря</div><div class="on"><b>Волна 2 · сейчас</b>до 28 февраля</div><div><b>Волна 3</b>до 30 апреля</div><div><b>На входе</b>+40%</div></div>
+ <div class="tk-g" id="tkg"></div>
+</section>
+
+<section class="pt w">
+ <div class="sh"><div><p class="ey">Партнёры</p><h2 data-split>С нами в 2027</h2></div><a class="btn o" href="#faq">Стать партнёром</a></div>
+ <div class="pt-g"><div>NORDA</div><div>cloudbit</div><div>Lumen.ai</div><div>PAYDAN</div><div>Kraken Labs</div></div>
+</section>
+
+<section class="fq w" id="faq">
+ <div><p class="ey">FAQ</p><h2 data-split>Частые вопросы</h2></div>
+ <div>
+  <details open><summary>На каком языке доклады?<i>+</i></summary><p>Основной язык — английский. Трек Frontend во второй день идёт на русском, для остальных докладов есть синхронные субтитры в приложении.</p></details>
+  <details><summary>Будут ли записи?<i>+</i></summary><p>Да, записи всех докладов доступны участникам с билетом Pro и Business через 2 недели после конференции.</p></details>
+  <details><summary>Можно ли вернуть билет?<i>+</i></summary><p>До 1 апреля — полный возврат. После — можно бесплатно переоформить билет на коллегу.</p></details>
+  <details><summary>Нужна ли виза в Сербию?<i>+</i></summary><p>Гражданам большинства стран СНГ виза не нужна для визита до 30 дней. Пришлём письмо-приглашение по запросу.</p></details>
+  <details><summary>Как стать партнёром?<i>+</i></summary><p>Напишите на partners@bdd.example — пришлём презентацию с пакетами: стенд, доклад от компании, нетворкинг с инженерами.</p></details>
+ </div>
+</section>
 </main>
-<footer><div class="w"><span>© 2026 Balkan Dev Days · Белград</span><span>Демо-проект студии noise. Мероприятие вымышленное.</span></div></footer>
-<div class="my" id="my"><span id="myt"></span><button id="myb">Показать</button></div>
-<div class="ov" id="ov"><div class="md" id="md"></div></div>
-<script>
-const $=id=>document.getElementById(id);
-const TR={fe:['Frontend','#22D3EE'],be:['Backend','#A3E635'],ai:['AI / ML','#F472B6']};
-const SP=[['Ана Јовановић','Staff Engineer, NORDA','fe','Строит дизайн-систему на 40 продуктов. Автор библиотеки компонентов с 12k звёзд.'],['Дмитрий Орлов','Principal, cloudbit','be','10 лет в высоконагруженных системах. Мигрировал монолит на 300 сервисов — и частично обратно.'],['Selin Kaya','ML Lead, Lumen.ai','ai','Обучает LLM для юридических документов на 9 языках.'],['Марко Пејић','CTO, PAYDAN','be','Платёжная инфраструктура для Балкан: 2 млн транзакций в день.'],
- ['Ирина Белова','Frontend Lead, Kraken Labs','fe','Перформанс-инженер. Ускорила загрузку маркетплейса в 3 раза.'],['Luka Novak','Researcher','ai','Пишет про оценку качества AI-агентов и автоматические тесты для них.'],['Никола Стојановић','DevRel, cloudbit','be','Ведёт крупнейший балканский подкаст о разработке.'],['Олег Ким','Indie hacker','fe','Сделал 6 продуктов в одиночку, два из них приносят $40k MRR.']];
-const PALS=[['#7C3AED','#22D3EE'],['#F472B6','#7C3AED'],['#22D3EE','#A3E635'],['#A3E635','#7C3AED']];
-function face(i){const [a,b]=PALS[i%4];return `<svg viewBox="0 0 200 200"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="200" height="200" fill="url(#g${i})"/><circle cx="100" cy="82" r="38" fill="#07061A" opacity=".85"/><path d="M30 200c4-50 34-74 70-74s66 24 70 74z" fill="#07061A" opacity=".85"/></svg>`}
-$('spk').innerHTML=SP.map((s,i)=>`<button class="sp rv" data-i="${i}"><div class="ph"><img src="img/sp${i+1}.webp" alt="${s[0]}" loading="lazy"></div><span class="trk" style="background:${TR[s[2]][1]}">${TR[s[2]][0]}</span><h3 style="margin-top:10px">${s[0]}</h3><p>${s[1]}</p></button>`).join('');
-const PR=[[['09:30','Открытие и кофе',null],['10:00','Как мы строили дизайн-систему для 40 продуктов',0],['10:00','Event sourcing без боли',1],['10:00','LLM для юридических текстов',2],['11:00','Платежи на Балканах: архитектура',3],['11:00','Core Web Vitals в реальном мире',4],['11:00','Как тестировать AI-агентов',5],['12:00','Обед',null],['13:00','Подкаст в прямом эфире: ваш стек в 2027',6],['14:00','Соло-продукт до $40k MRR',7],['14:00','Postgres как очередь: когда можно',1]],
- [['10:00','React Server Components: год в продакшене',4],['10:00','Наблюдаемость за 1 день',6],['10:00','RAG, который не врёт',5],['11:30','Микросервисы: путь обратно',1],['11:30','Анимации без jank',0],['11:30','Fine-tuning на маленьких данных',2],['13:00','Обед',null],['14:00','Панель: найм инженеров на Балканах',3],['15:30','Закрытие и afterparty',null]]];
-let day=0;const offT=new Set(),mine=new Set();
-$('tf').innerHTML=Object.entries(TR).map(([k,[n,c]])=>`<button data-t="${k}"><i style="background:${c}"></i>${n}</button>`).join('');
-function prog(){$('sl').innerHTML=PR[day].map(([t,h,s],j)=>{if(s===null)return `<div class="brk">${t} · ${h}</div>`;const sp=SP[s],k=sp[2];if(offT.has(k))return '';const id=day+'-'+j;
- return `<div class="ses" style="--tc:${TR[k][1]}"><div class="t">${t}<small>${['Зал A','Зал B','Зал C'][Object.keys(TR).indexOf(k)]}</small></div><div><span class="trk" style="background:${TR[k][1]}">${TR[k][0]}</span><h3 style="margin-top:8px">${h}</h3><p>${sp[0]} · ${sp[1]}</p></div><button class="star${mine.has(id)?' on':''}" data-id="${id}" aria-label="В моё расписание">${mine.has(id)?'★':'☆'}</button></div>`}).join('')}
-$('day').onclick=e=>{const b=e.target.closest('button');if(!b)return;day=+b.dataset.d;$('day').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));prog()};
-$('tf').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.t;offT.has(k)?offT.delete(k):offT.add(k);b.classList.toggle('off');prog()};
-$('sl').onclick=e=>{const b=e.target.closest('.star');if(!b)return;const id=b.dataset.id;mine.has(id)?mine.delete(id):mine.add(id);prog();$('my').classList.toggle('op',mine.size>0);$('myt').textContent=`★ В моём расписании: ${mine.size}`};
-$('myb').onclick=()=>{const L=[...mine].sort().map(id=>{const [d,j]=id.split('-').map(Number);const [t,h,s]=PR[d][j];return `<div class="ses" style="--tc:${TR[SP[s][2]][1]};grid-template-columns:110px 1fr"><div class="t">${t}<small>${d?'16':'15'} мая</small></div><div><h3>${h}</h3><p>${SP[s][0]}</p></div></div>`});
- modal(`<h2 style="font-size:28px;margin-bottom:20px">Моё расписание</h2><div class="sl">${L.join('')}</div><button class="btn" style="margin-top:20px;width:100%" onclick="toastIcs()">Добавить в календарь (.ics)</button>`)};
-function toastIcs(){$('md').insertAdjacentHTML('beforeend','<p style="margin-top:12px;color:var(--c4);text-align:center">✓ Файл календаря сформирован (демо)</p>')}
-const TX=[['Standard',89,129,['Доступ ко всем докладам','Кофе-брейки и обед','Мобильное приложение'],'64'],['Pro',149,199,['Всё из Standard','Записи всех докладов','Afterparty','Мерч-пак'],'38',1],['Business',290,390,['Всё из Pro','Именной бейдж компании','Закрытый нетворкинг со спикерами','Счёт для компании'],'21']];
-$('tix').innerHTML=TX.map(([n,p,o,l,left,h],i)=>`<div class="tk rv${h?' hot':''}">${h?'<span class="trk" style="background:var(--c4);position:absolute;right:20px;top:20px">Популярный</span>':''}<h3>${n}</h3><div class="p">€${p}<s>€${o}</s></div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><div class="left">Осталось по этой цене: ${left}%<div class="bar"><i style="width:${left}%"></i></div></div><button class="btn${h?'':' g'}" data-b="${i}">Купить ${n}</button></div>`).join('');
-function modal(h){$('md').innerHTML='<button class="x" id="mx" aria-label="Закрыть">✕</button>'+h;$('ov').classList.add('op');$('mx').onclick=()=>$('ov').classList.remove('op')}
-$('ov').onclick=e=>{if(e.target===$('ov'))$('ov').classList.remove('op')};addEventListener('keydown',e=>{if(e.key==='Escape')$('ov').classList.remove('op')});
-$('spk').onclick=e=>{const b=e.target.closest('.sp');if(!b)return;const i=+b.dataset.i,s=SP[i];const talks=PR.flatMap((d,di)=>d.filter(x=>x[2]===i).map(x=>`<div class="ses" style="--tc:${TR[s[2]][1]};grid-template-columns:110px 1fr"><div class="t">${x[0]}<small>${di?'16':'15'} мая</small></div><div><h3>${x[1]}</h3></div></div>`));
- modal(`<div style="display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:center"><div style="aspect-ratio:1;border-radius:18px;overflow:hidden"><img src="img/sp${i+1}.webp" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><div><span class="trk" style="background:${TR[s[2]][1]}">${TR[s[2]][0]}</span><h2 style="font-size:26px;margin:10px 0 6px">${s[0]}</h2><p style="color:var(--mut)">${s[1]}</p></div></div><p style="margin:20px 0">${s[3]}</p><p class="mono" style="color:var(--mut);margin-bottom:10px">Доклады</p><div class="sl">${talks.join('')}</div>`)};
-$('tix').onclick=e=>{const b=e.target.closest('[data-b]');if(!b)return;const t=TX[+b.dataset.b];let q=1;
- const r=()=>{modal(`<p class="mono" style="color:var(--mut)">Билет ${t[0]}</p><h2 style="font-size:28px;margin:8px 0 20px">Оформление</h2><form id="tf2" novalidate style="display:grid;gap:10px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div class="qty"><button type="button" id="qm">−</button><b id="qn">${q}</b><button type="button" id="qp">+</button></div><span>${q>=5?'<span style="color:var(--c4)">−10% за группу</span> · ':''}<b style="font:800 26px Unbounded" id="qt">€${Math.round(t[1]*q*(q>=5?.9:1))}</b></span></div>
- <input placeholder="Имя и фамилия*" required><input placeholder="E-mail*" type="email" required><input placeholder="Компания (для счёта)"><select><option>Оплата картой</option><option>Счёт для юрлица</option></select><button class="btn">Оплатить</button><p style="font-size:12px;color:var(--mut);text-align:center">Демо: оплата не проводится</p></form>`);
- $('qm').onclick=()=>{q=Math.max(1,q-1);r()};$('qp').onclick=()=>{q=Math.min(20,q+1);r()};
- $('tf2').onsubmit=e=>{e.preventDefault();let ok=true;e.target.querySelectorAll('[required]').forEach(x=>{const b=!x.value.trim();x.classList.toggle('err',b);if(b)ok=false});if(!ok)return;const nm=e.target.querySelector('input').value;
-  const qr=[...Array(81)].map((_,k)=>`<i class="${(k*7+k%5*3)%3?'':'o'}"></i>`).join('');
-  modal(`<h2 style="font-size:28px">Готово! 🎉</h2><p style="color:var(--mut);margin-top:8px">Билет${q>1?'ы':''} отправлен${q>1?'ы':''} на почту. Добавьте в Wallet, чтобы пройти без очереди.</p><div class="ticket"><div><p class="mono" style="opacity:.8">Balkan Dev Days 2027</p><h3 style="font-size:28px;margin:10px 0">${t[0]}${q>1?' × '+q:''}</h3><p>${nm}</p><p class="mono" style="opacity:.8;margin-top:14px">15–16 мая · Sava Centar · BDD-${Math.floor(1e5+Math.random()*9e5)}</p></div><div class="qr">${qr}</div></div>`)}};r()};
-const T=new Date('2027-05-15T09:30:00+02:00');function cd(){let s=Math.max(0,Math.floor((T-new Date())/1000));const d=Math.floor(s/86400);s%=86400;$('cdD').textContent=d;$('cdH').textContent=String(Math.floor(s/3600)).padStart(2,'0');s%=3600;$('cdM').textContent=String(Math.floor(s/60)).padStart(2,'0');$('cdS').textContent=String(s%60).padStart(2,'0')}
-cd();setInterval(cd,1000);prog();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-</script>
+
+<footer class="ft">
+ <div class="w">
+  <h2 data-split>Увидимся<br>в <span>Белграде</span></h2>
+  <div class="ft-r"><p>Sava Centar, Милентија Поповића 9, Нови Београд. 15–16 мая 2027, двери открываются в 09:00.</p><a class="btn" href="#tix" data-mag>Купить билет</a></div>
+  <div class="ft-b"><span>© 2026 Balkan Dev Days · Белград</span><span>Демо-проект студии noise. Мероприятие вымышленное.</span></div>
+ </div>
+</footer>
+
+<div class="ov" id="ov"></div>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-label="Спикер"></div>
+<aside class="ms" id="ms" aria-label="Моё расписание"></aside>
+<aside class="ck" id="ck" aria-label="Покупка билета"></aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script><script src="js/kit.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
