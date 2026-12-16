@@ -4,7 +4,7 @@ const {$,$$,reduce,fine}=Kit;Kit.hold=!reduce;
 const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('op');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('op'),2400)};
 
 /* ── данные ── */
-const TR={fe:['Frontend','#22D3EE'],be:['Backend','#A3E635'],ai:['AI / ML','#F472B6']};const TK=Object.keys(TR);
+const TR={fe:['Frontend','#8DAAF0'],be:['Backend','#C9BCFF'],ai:['AI / ML','#E6B3CB']};const TK=Object.keys(TR);
 const SP=[['Ана Јовановић','Staff Engineer, NORDA','fe','Строит дизайн-систему на 40 продуктов. Автор библиотеки компонентов с 12k звёзд.'],['Дмитрий Орлов','Principal, cloudbit','be','10 лет в высоконагруженных системах. Мигрировал монолит на 300 сервисов — и частично обратно.'],['Selin Kaya','ML Lead, Lumen.ai','ai','Обучает LLM для юридических документов на 9 языках.'],['Марко Пејић','CTO, PAYDAN','be','Платёжная инфраструктура для Балкан: 2 млн транзакций в день.'],
  ['Ирина Белова','Frontend Lead, Kraken Labs','fe','Перформанс-инженер. Ускорила загрузку маркетплейса в 3 раза.'],['Luka Novak','Researcher','ai','Пишет про оценку качества AI-агентов и автоматические тесты для них.'],['Никола Стојановић','DevRel, cloudbit','be','Ведёт крупнейший балканский подкаст о разработке.'],['Олег Ким','Indie hacker','fe','Сделал 6 продуктов в одиночку, два из них приносят $40k MRR.']];
 /* [день, начало, длительность (мин), название, спикер|null, дорожка|null] */

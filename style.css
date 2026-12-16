@@ -4,7 +4,7 @@
 *{box-sizing:border-box}
 html{overflow-x:clip;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Dela Gothic One',sans-serif;font-weight:400;margin:0;line-height:.95;letter-spacing:-.01em}
+h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:400;margin:0;line-height:.95;letter-spacing:-.01em}
 p{margin:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 img{display:block;max-width:100%}
 .w{padding-left:var(--pad);padding-right:var(--pad)}
@@ -21,13 +21,13 @@ img{display:block;max-width:100%}
 .pl.off{visibility:hidden}
 .pl-t{width:min(560px,88vw);font:500 14px/1.9 'JetBrains Mono',monospace;color:var(--mut)}
 .pl-t div{opacity:0}.pl-t b{color:var(--be);font-weight:500}.pl-t em{color:var(--fe);font-style:normal}
-.pl-big{position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(80px,16vw,260px)/1 'Dela Gothic One';color:var(--be);opacity:0}
+.pl-big{position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(80px,16vw,260px)/1 'Inter Tight';color:var(--be);opacity:0}
 
 /* шапка */
 .hd{position:fixed;top:0;left:0;right:0;z-index:60;height:76px;display:flex;align-items:center;gap:34px;padding:0 var(--pad);transition:transform .6s var(--ease),background .4s}
 .hd.sc{background:rgba(9,8,15,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .hd.hid{transform:translateY(-100%)}
-.logo{font:400 24px 'Dela Gothic One';letter-spacing:-.01em}.logo span{color:var(--be)}
+.logo{font:400 24px 'Inter Tight';letter-spacing:-.01em}.logo span{color:var(--be)}
 .hd nav{display:flex;gap:26px;margin-left:auto;font:500 15px Inter}
 .hd nav a{color:var(--mut);transition:color .3s}.hd nav a:hover{color:var(--tx)}
 .my{display:flex;align-items:center;gap:8px;height:46px;padding:0 16px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--ln);font:600 14px Inter}
@@ -44,7 +44,7 @@ img{display:block;max-width:100%}
 .h-b{display:flex;gap:10px;flex-wrap:wrap}
 .cd{display:flex;gap:10px;margin-top:40px}
 .cd div{background:var(--p);border-radius:18px;padding:14px 16px 10px;min-width:92px;box-shadow:inset 0 0 0 1px var(--ln)}
-.cd b{display:block;font:400 44px/1 'Dela Gothic One';font-variant-numeric:tabular-nums}
+.cd b{display:block;font:400 44px/1 'Inter Tight';font-variant-numeric:tabular-nums}
 .cd small{font:500 11px 'JetBrains Mono';text-transform:uppercase;color:var(--mut)}
 .bdg-w{position:relative;height:min(84vh,760px);display:flex;flex-direction:column;align-items:center}
 .lny{position:absolute;left:50%;top:-140px;width:400px;height:100%;margin-left:-200px;overflow:visible;pointer-events:none}
@@ -54,10 +54,10 @@ img{display:block;max-width:100%}
 .bdg-in::before{content:"";position:absolute;left:50%;top:14px;width:54px;height:10px;margin-left:-27px;border-radius:10px;background:var(--bg);opacity:.9}
 .bdg-t{height:150px;background:var(--vi);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px 20px}
 .bdg-t svg{position:absolute;inset:0;width:100%;height:100%}
-.bdg-t b{position:relative;font:400 38px/1 'Dela Gothic One';color:#fff}
+.bdg-t b{position:relative;font:400 38px/1 'Inter Tight';color:#fff}
 .bdg-b{padding:18px 20px 20px}
 .bdg-b small{font:500 10px 'JetBrains Mono';text-transform:uppercase;color:#6B6880}
-.bdg-b .nm{font:400 30px/1.02 'Dela Gothic One';margin:6px 0 4px;min-height:62px;word-break:break-word}
+.bdg-b .nm{font:400 30px/1.02 'Inter Tight';margin:6px 0 4px;min-height:62px;word-break:break-word}
 .bdg-b .co{font:600 15px Inter;color:#4B4860}
 .bdg-f{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;padding-top:14px;border-top:1.5px dashed #D9D6E8}
 .bdg-f .tr{font:600 11px 'JetBrains Mono';text-transform:uppercase;border-radius:99px;padding:5px 10px;background:var(--bg);color:var(--be)}
@@ -71,7 +71,7 @@ img{display:block;max-width:100%}
 /* цифры */
 .mq{overflow:hidden;background:var(--be);color:var(--bg);padding:18px 0;transform:rotate(-1.5deg);margin:30px -20px 0}
 .mq-t{display:flex;width:max-content}
-.mq-t div{display:flex;gap:40px;padding-right:40px;font:400 34px 'Dela Gothic One';white-space:nowrap;align-items:center}
+.mq-t div{display:flex;gap:40px;padding-right:40px;font:400 34px 'Inter Tight';white-space:nowrap;align-items:center}
 .mq-t div i{width:16px;height:16px;border-radius:50%;background:var(--bg)}
 
 /* 2026 */
@@ -97,7 +97,7 @@ img{display:block;max-width:100%}
 .sp .ph .trk{position:absolute;left:12px;top:12px;background:var(--bg);color:var(--tc)}
 .sp .ph i{position:absolute;right:12px;bottom:12px;width:42px;height:42px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-style:normal;color:#fff;transform:scale(0);transition:transform .5s var(--ease)}
 .sp:hover .ph i{transform:scale(1)}
-.sp b{font:400 20px/1.1 'Dela Gothic One'}
+.sp b{font:400 20px/1.1 'Inter Tight'}
 .sp span{color:var(--mut);font-size:14px}
 
 /* программа — горизонтальная лента */
@@ -113,7 +113,7 @@ img{display:block;max-width:100%}
 .tax{position:absolute;left:0;right:0;top:0;height:34px;border-bottom:1px solid var(--ln)}
 .tax span{position:absolute;top:6px;font:500 12px 'JetBrains Mono';color:var(--mut);transform:translateX(-50%)}
 .tax span::after{content:"";position:absolute;left:50%;top:22px;width:1px;height:calc(100vh);background:var(--ln);opacity:.45}
-.dy{position:absolute;top:44px;bottom:0;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font:400 44px 'Dela Gothic One';color:var(--ln)}
+.dy{position:absolute;top:44px;bottom:0;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font:400 44px 'Inter Tight';color:var(--ln)}
 .ln{position:absolute;left:0;right:0;height:calc((100% - 64px)/3 - 10px)}
 
 .ses{position:absolute;top:0;bottom:0;border-radius:20px;background:var(--p2);padding:16px 18px;display:flex;flex-direction:column;gap:6px;overflow:hidden;box-shadow:inset 0 0 0 1.5px var(--ln);transition:box-shadow .3s,background .3s,opacity .4s}
@@ -126,7 +126,7 @@ img{display:block;max-width:100%}
 .ses.now{box-shadow:inset 0 0 0 2px var(--tc);background:#232134}
 .ses.off{opacity:.12}
 .ses.all{background:repeating-linear-gradient(-45deg,var(--p2) 0 12px,#17161F 12px 24px);align-items:center;justify-content:center;text-align:center}
-.ses.all h3{font:400 22px 'Dela Gothic One'}
+.ses.all h3{font:400 22px 'Inter Tight'}
 .ses.all::before{display:none}
 .ph-l{position:absolute;top:220px;bottom:30px;left:36%;width:2px;background:var(--be);z-index:4;pointer-events:none}
 .ph-l b{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--be);color:var(--bg);font:600 13px 'JetBrains Mono';padding:5px 10px;border-radius:99px;white-space:nowrap}
@@ -158,7 +158,7 @@ img{display:block;max-width:100%}
 .tk:hover{transform:translateY(-6px)}
 .tk.hot{background:var(--vi);box-shadow:none}
 .tk h3{font-size:30px}
-.tk .p{font:400 64px/1 'Dela Gothic One'}
+.tk .p{font:400 64px/1 'Inter Tight'}
 .tk .p s{font:500 18px Inter;color:var(--mut);margin-left:10px}
 .tk.hot .p s{color:#C9B8F5}
 .tk ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -209,16 +209,16 @@ img{display:block;max-width:100%}
 .ck-b{flex:1;overflow:auto;padding:20px 24px;display:grid;gap:12px;align-content:start;overscroll-behavior:contain}
 .tp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .tp button{border-radius:16px;padding:14px 12px;text-align:left;box-shadow:inset 0 0 0 1.5px var(--ln);transition:background .3s}
-.tp button b{display:block;font:400 18px 'Dela Gothic One'}.tp button small{color:var(--mut);font-size:13px}
+.tp button b{display:block;font:400 18px 'Inter Tight'}.tp button small{color:var(--mut);font-size:13px}
 .tp button.on{background:var(--be);color:var(--bg);box-shadow:none}.tp button.on small{color:var(--bg)}
 .ck input{height:52px;border-radius:16px;border:0;background:var(--p2);color:var(--tx);padding:0 16px;font:500 15px Inter;outline:0;box-shadow:inset 0 0 0 1.5px var(--ln);width:100%}
 .ck input:focus{box-shadow:inset 0 0 0 1.5px var(--be)}.ck input.err{box-shadow:inset 0 0 0 1.5px var(--ai)}
 .qn{display:flex;align-items:center;justify-content:space-between;background:var(--p2);border-radius:16px;padding:8px 8px 8px 16px}
 .qn div{display:flex;align-items:center;gap:4px}.qn button{width:38px;height:38px;border-radius:50%;background:var(--bg);font-size:18px}.qn span{min-width:28px;text-align:center;font-weight:700}
 .ck-f{padding:18px 24px 24px;border-top:1px solid var(--ln);display:grid;gap:12px}
-.tt{display:flex;justify-content:space-between;align-items:baseline;font:400 32px 'Dela Gothic One'}.tt small{font:500 13px Inter;color:var(--mut)}
+.tt{display:flex;justify-content:space-between;align-items:baseline;font:400 32px 'Inter Tight'}.tt small{font:500 13px Inter;color:var(--mut)}
 .tic{background:#F4F3FF;color:var(--bg);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1fr auto}
-.tic .a{padding:20px}.tic .a small{font:500 10px 'JetBrains Mono';text-transform:uppercase;color:#6B6880}.tic .a b{display:block;font:400 24px/1.05 'Dela Gothic One';margin:4px 0 10px}
+.tic .a{padding:20px}.tic .a small{font:500 10px 'JetBrains Mono';text-transform:uppercase;color:#6B6880}.tic .a b{display:block;font:400 24px/1.05 'Inter Tight';margin:4px 0 10px}
 .tic .q{padding:16px;border-left:2px dashed #D9D6E8;display:grid;place-items:center}.tic .q svg{width:110px;height:110px}
 .toast{position:fixed;left:50%;bottom:24px;z-index:90;background:var(--be);color:var(--bg);padding:13px 20px;border-radius:99px;font:600 14px Inter;transform:translate(-50%,180%);transition:transform .6s var(--ease);pointer-events:none;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis}
 .toast.op{transform:translate(-50%,0)}
@@ -248,3 +248,17 @@ img{display:block;max-width:100%}
   .tp{grid-template-columns:1fr}
 }
 .w{padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ===== Редакция v4: серьёзная конференция вместо кислоты ===== */
+:root{--bg:#0C0C10;--p:#141419;--p2:#1B1B22;--ln:#26262F;--tx:#F2F1F6;--mut:#9A98A8;
+  --vi:#1E1B2E;--be:#C9BCFF;--fe:#8DAAF0;--ai:#E6B3CB;--k-c:#C9BCFF;--k-grain:0}
+h1,h2,h3{font-family:'Inter Tight',Inter,sans-serif;font-weight:600;letter-spacing:-.04em;line-height:1}
+.mono,.ey{font:500 13px/1.4 Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.mq{display:none}
+.sp .ph{background:var(--p2);border-radius:16px}
+.sp .ph img{filter:grayscale(1) contrast(1.05);mix-blend-mode:normal;opacity:.92}
+.sp:hover .ph img{opacity:1}
+.tk.hot{background:var(--vi);box-shadow:inset 0 0 0 1px rgba(201,188,255,.45)}
+.bdg-t{background:linear-gradient(135deg,#2A2545,#17151F)}
+.hero h1 .l2{color:var(--tx);-webkit-text-stroke:0}
+.hero h1{font-weight:600}
