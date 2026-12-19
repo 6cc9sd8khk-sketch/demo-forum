@@ -84,7 +84,7 @@ function graph(){
   const merges=items.filter(o=>o.p.sp===null).map(o=>o.y);
   const y0=-10,y1=H+10,bounds=[y0,...merges,y1];
   const talksIn=(a,b)=>items.some(o=>o.p.sp!==null&&o.y>a&&o.y<b);
-  let s=`<path class="rail" stroke="#121417" d="M${X.main} ${talksIn(y0,merges[0]??y1)?y0:items[0].y} V${talksIn(merges[merges.length-1]??y0,y1)?y1:items[items.length-1].y}"/>`;
+  let s=`<path class="rail" stroke="var(--ink)" d="M${X.main} ${talksIn(y0,merges[0]??y1)?y0:items[0].y} V${talksIn(merges[merges.length-1]??y0,y1)?y1:items[items.length-1].y}"/>`;
   TK.forEach(k=>{let d='';for(let j=0;j<bounds.length-1;j++){const a=bounds[j],b=bounds[j+1];if(b-a<40||!talksIn(a,b))continue;
       const isA=j>0,isB=j+1<bounds.length-1;const sa=isA?a:a,sb=b;
       d+=isA?`M${X.main} ${sa} C${X.main} ${sa+26} ${X[k]} ${sa+8} ${X[k]} ${sa+34} `:`M${X[k]} ${sa} `;
@@ -93,10 +93,10 @@ function graph(){
   const picked=items.filter(o=>o.p.sp!==null&&mine.has(o.p.i));
   if(picked.length){const ya=picked[0].y,yb=picked[picked.length-1].y;
     s+=`<path class="mine" d="M${XM} ${ya} V${yb}"/>`;
-    picked.forEach(o=>{s+=`<path class="cp" d="M${XM} ${o.y} C${XM-14} ${o.y} ${X[o.p.k]+20} ${o.y} ${X[o.p.k]+9} ${o.y}"/><circle cx="${XM}" cy="${o.y}" r="5" fill="#121417"/>`})}
+    picked.forEach(o=>{s+=`<path class="cp" d="M${XM} ${o.y} C${XM-14} ${o.y} ${X[o.p.k]+20} ${o.y} ${X[o.p.k]+9} ${o.y}"/><circle cx="${XM}" cy="${o.y}" r="5" fill="var(--ink)"/>`})}
   items.forEach(o=>{const p=o.p;
-    if(p.sp===null)s+=`<circle cx="${X.main}" cy="${o.y}" r="${mob?9:11}" fill="#121417"/><circle cx="${X.main}" cy="${o.y}" r="${mob?3.5:4}" fill="#fff"/>`;
-    else{const on=mine.has(p.i);s+=`<circle cx="${X[p.k]}" cy="${o.y}" r="${mob?7:9}" fill="${on?`var(--${p.k})`:'#fff'}" stroke="var(--${p.k})" stroke-width="${mob?3.5:4.5}"/>`}});
+    if(p.sp===null)s+=`<circle cx="${X.main}" cy="${o.y}" r="${mob?9:11}" fill="var(--ink)"/><circle cx="${X.main}" cy="${o.y}" r="${mob?3.5:4}" fill="var(--bg)"/>`;
+    else{const on=mine.has(p.i);s+=`<circle cx="${X[p.k]}" cy="${o.y}" r="${mob?7:9}" fill="${on?`var(--${p.k})`:'var(--bg)'}" stroke="var(--${p.k})" stroke-width="${mob?3.5:4.5}"/>`}});
   S.innerHTML=s;
 }
 L.addEventListener('click',e=>{

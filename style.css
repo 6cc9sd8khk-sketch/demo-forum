@@ -213,3 +213,49 @@ h1,h2,h3{font-family:var(--mono);font-weight:700;letter-spacing:-.04em;line-heig
 .toast.op{transform:translate(-50%,0)}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast,.btn,.row>button{transition:none}}
+
+/* ── смесь со старой версией: тёмный фиолетовый зал, Inter Tight, неоновые ветки ── */
+:root{--bg:#09080F;--ink:#F4F3FF;--mut:#9A97B0;--line:#2A2838;--paper:#13121C;--fe:#22D3EE;--be:#A3E635;--ai:#F472B6;--vi:#7C3AED;--lav:#C4B5FD;--dk:#09080F}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg)}
+h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:600;letter-spacing:-.035em;line-height:.98}
+.hero h1{font-weight:600;letter-spacing:-.05em;line-height:.9;font-size:clamp(52px,8.4vw,136px)}
+.hero h1 .yr{background:linear-gradient(90deg,var(--lav),#8B5CF6 60%,var(--ai));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero::before{content:"";position:absolute;width:1100px;height:1100px;left:-320px;top:-420px;background:radial-gradient(circle,rgba(124,58,237,.42),transparent 62%);pointer-events:none}
+.hero::after{content:"";position:absolute;width:700px;height:700px;right:-200px;bottom:-300px;background:radial-gradient(circle,rgba(244,114,182,.16),transparent 62%);pointer-events:none}
+.hg .n{fill:var(--bg)}
+::selection{background:var(--vi);color:#fff}
+:focus-visible{outline-color:var(--lav)}
+.skip{background:var(--lav);color:var(--dk)}
+.btn{background:var(--lav);color:var(--dk)}
+.btn:hover{background:#fff}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #4a4660}
+.btn.o:hover{background:var(--ink);color:var(--dk)}
+.tag{background:color-mix(in srgb,var(--c) 14%,var(--paper));color:var(--c)}
+.mine-l b{background:var(--lav);color:var(--dk)}
+.days button[aria-selected=true]{background:var(--lav);color:var(--dk)}
+.row.on .pk{background:var(--c,var(--lav));color:var(--dk)}
+.conf .ch button{background:var(--paper);color:var(--ink)}
+.spk li button i{background:var(--paper)}
+.rel div::before{background:var(--bg)}
+.rel .head{color:var(--dk)}
+.tk.hot{background:linear-gradient(160deg,#7C3AED,#4C1D95);color:#fff;box-shadow:0 30px 60px -24px rgba(124,58,237,.7)}
+.tk.hot .btn{background:#fff;color:var(--dk)}
+.badge .strap{background:repeating-linear-gradient(180deg,#7C3AED 0 26px,#5B21B6 26px 28px)}
+.badge .card{color:#121417}
+.bd-f input{background:var(--paper);color:var(--ink)}
+.go{background:linear-gradient(135deg,#7C3AED,#3B0F8C);color:#fff}
+.go .btn{background:var(--be);color:var(--dk)}
+.toast{background:var(--lav);color:var(--dk)}
+.spk img{filter:grayscale(1) contrast(1.05);transition:filter .5s}
+.spk li:hover img,.spk article:hover img{filter:none}
+.sec-h p,.faq details p{color:#B7B4CC}
+.row>button:hover{background:#1B1A27}
+.conf>div{background:#2A1420;color:var(--ink)}
+.conf code{color:var(--ai)}
+.conf .ch button{box-shadow:inset 0 0 0 1.5px #6b2a4a}
+.bd-f .err{color:#FF8FA3}
+.bd-ok{background:#15281A;color:var(--ink)}
+.pt-l{color:#6E6A88}
+.tk.hot .nx,.tk.hot .left{color:#DDD3FF}
+.go p{color:#E4DCFF}
+.ft{background:var(--bg);color:var(--mut);border-top-color:var(--line)}
