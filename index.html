@@ -1,112 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Balkan Dev Days 2027 — IT-конференция в Белграде, 15–16 мая</title>
-<meta name="description" content="Два дня, три трека и 40 докладов о frontend, backend и AI. Белград, Sava Centar, 15–16 мая 2027. Билеты от €89.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%2309080F%22/%3E%3Cpath d=%22M8 22L14 10M18 22l6-12%22 stroke=%22%23A3E635%22 stroke-width=%223.4%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<meta name="description" content="Три трека — frontend, backend и AI, 40 докладов от инженеров с продакшеном за плечами. Белград, Sava Centar, 15–16 мая 2027. Соберите своё расписание и скачайте его в календарь.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121417'/%3E%3Cpath d='M9 4v24M9 12c0 6 7 4 7 10v6M9 12c0 7 14 4 14 12v4' stroke='%23fff' stroke-width='2.6' fill='none'/%3E%3Ccircle cx='9' cy='12' r='3.4' fill='%23F0501F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="js/kit.css?v=3">
-<link rel="stylesheet" href="style.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..800&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
-<div class="pl" aria-hidden="true"><div class="pl-t" id="plt"></div><div class="pl-big">BDD/27</div></div>
-<div class="k-bar"></div><div class="k-grain"></div>
-
-<header class="hd" id="hd">
- <a class="logo" href="#top">BDD<span>/27</span></a>
- <nav><a href="#spk">Спикеры</a><a href="#prog">Программа</a><a href="#tix">Билеты</a><a href="#faq">FAQ</a></nav>
- <button class="my" id="myB" type="button">★ Моё расписание <b id="myN">0</b></button>
- <a class="btn" href="#tix">Купить билет</a>
+<a class="skip" href="#main">К содержанию</a>
+<header class="hd w">
+  <a class="logo" href="#top" aria-label="Balkan Dev Days 2027, наверх">BDD<span>/27</span></a>
+  <nav class="nav" aria-label="Разделы"><a href="#program">Программа</a><a href="#speakers">Спикеры</a><a href="#tickets">Билеты</a><a href="#faq">Вопросы</a></nav>
+  <a class="mine-l" href="#program" id="mineTop">Моя ветка <b id="mineN">0</b></a>
+  <a class="btn" href="#tickets">Купить билет</a>
 </header>
 
-<main id="top">
-<section class="hero w">
- <div>
-  <p class="ey">15–16 мая 2027 · Белград · Sava Centar</p>
-  <h1 aria-label="Balkan Dev Days 2027"><span class="ln1" style="display:block">Balkan</span><span class="l2" style="display:block">Dev Days</span><span class="l3" style="display:block">2027</span></h1>
-  <p class="ld">Два дня, три трека и 40 докладов о frontend, backend и AI — от инженеров, которые строят продукты на Балканах и в Европе.</p>
-  <div class="h-b"><a class="btn" href="#tix">Билеты от €89</a><a class="btn o" href="#prog">Программа</a></div>
-  <div class="cd" id="cd"><div><b>0</b><small>дней</small></div><div><b>0</b><small>часов</small></div><div><b>0</b><small>минут</small></div><div><b>0</b><small>секунд</small></div></div>
- </div>
- <div class="bdg-w" id="bw">
-  <svg class="lny" viewBox="0 0 400 800" aria-hidden="true"><path id="lny" d="M200 0L200 400" fill="none" stroke="#4B4470" stroke-width="22" stroke-linecap="round"/><path id="lny2" d="M200 0L200 400" fill="none" stroke="#C9BCFF" stroke-width="3" stroke-dasharray="1 14" stroke-linecap="round"/></svg>
-  <div class="bdg" id="bdg" data-cur="Потяните">
-   <div class="bdg-in">
-    <div class="bdg-t"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><circle cx="250" cy="20" r="80" fill="#C9BCFF" opacity=".9"/><circle cx="40" cy="160" r="70" fill="#8DAAF0" opacity=".8"/><path d="M0 110L300 40" stroke="#09080F" stroke-width="10" opacity=".3"/></svg><b>BDD/27</b></div>
-    <div class="bdg-b"><small>Участник</small><div class="nm" id="bnm">Ваше имя</div><div class="co" id="bco">Белград · 15–16 мая</div><div class="bdg-f"><span class="tr" id="btr">Standard</span><svg viewBox="0 0 21 21" id="bqr" shape-rendering="crispEdges"></svg></div></div>
-    <div class="gl" id="bgl"></div>
-   </div>
+<main id="main">
+<section class="hero w" id="top" aria-labelledby="h1">
+  <div class="hero-t">
+    <h1 id="h1">Balkan Dev Days 2027</h1>
+    <p class="lead">15–16 мая, Белград, Sava Centar. Три трека — три ветки: frontend, backend и&nbsp;AI. Сорок докладов от&nbsp;инженеров, у&nbsp;которых это работает в&nbsp;продакшене. На&nbsp;обеде все в&nbsp;main.</p>
+    <div class="acts">
+      <a class="btn" href="#tickets" id="heroBuy">Купить билет</a>
+      <a class="btn o" href="#program">Собрать своё расписание</a>
+    </div>
+    <p class="cd" aria-live="off">До релиза<b id="cd">—</b></p>
   </div>
-  <div class="nmi"><input id="nmI" maxlength="28" placeholder="Впишите имя — и потяните бейдж" aria-label="Имя на бейдже"></div>
- </div>
+  <div class="hg" aria-hidden="true">
+    <svg viewBox="0 0 520 900" preserveAspectRatio="xMidYMin slice" id="hgSvg">
+      <path class="r" stroke="#121417" d="M110 70 V 940" style="--d:0s"/>
+      <path class="r" stroke="#2A5BFF" d="M110 250 C 110 320 210 300 210 370 V 940" style="--d:.55s"/>
+      <path class="r" stroke="#0C9A66" d="M110 250 C 110 340 320 320 320 410 V 940" style="--d:.7s"/>
+      <path class="r" stroke="#F0501F" d="M110 250 C 110 360 430 340 430 450 V 940" style="--d:.85s"/>
+      <circle class="n" cx="110" cy="120" r="13" stroke="#121417" style="--d:.2s"/>
+      <text x="140" y="116" style="--d:.25s"><tspan class="lb">v2026</tspan></text>
+      <text x="140" y="136" class="sm" style="--d:.25s">1 100 человек в одном зале</text>
+      <circle class="n" cx="110" cy="250" r="17" stroke="#121417" style="--d:.4s;fill:#121417"/>
+      <text x="142" y="246" style="--d:.45s"><tspan class="lb">HEAD → v2027</tspan></text>
+      <text x="142" y="266" class="sm" style="--d:.45s">Белград, 15 мая, 09:30</text>
+      <circle class="n" cx="210" cy="470" r="11" stroke="#2A5BFF" style="--d:1.2s"/>
+      <circle class="n" cx="210" cy="600" r="11" stroke="#2A5BFF" style="--d:1.3s"/>
+      <circle class="n" cx="210" cy="760" r="11" stroke="#2A5BFF" style="--d:1.4s"/>
+      <circle class="n" cx="320" cy="510" r="11" stroke="#0C9A66" style="--d:1.3s"/>
+      <circle class="n" cx="320" cy="650" r="11" stroke="#0C9A66" style="--d:1.4s"/>
+      <circle class="n" cx="320" cy="790" r="11" stroke="#0C9A66" style="--d:1.5s"/>
+      <circle class="n" cx="430" cy="545" r="11" stroke="#F0501F" style="--d:1.4s"/>
+      <circle class="n" cx="430" cy="700" r="11" stroke="#F0501F" style="--d:1.5s"/>
+      <circle class="n" cx="430" cy="830" r="11" stroke="#F0501F" style="--d:1.6s"/>
+      <text x="222" y="392" class="lb" style="--d:1s">frontend</text>
+      <text x="332" y="432" class="lb" style="--d:1.1s">backend</text>
+      <text x="442" y="472" class="lb" style="--d:1.2s">ai</text>
+    </svg>
+  </div>
 </section>
 
-<div class="mq" data-marquee data-speed="26"><div class="mq-t"><div>1 200+ участников<i></i>40 докладов<i></i>3 трека<i></i>14 стран<i></i>Хакатон 24 часа<i></i></div><div aria-hidden="true">1 200+ участников<i></i>40 докладов<i></i>3 трека<i></i>14 стран<i></i>Хакатон 24 часа<i></i></div></div></div>
-
-<section class="was" id="was">
- <div class="sh w"><div><p class="ey">Как это было в 2026</p><h2 data-split>1 100 человек в одном зале</h2></div><p data-up>Тяните ленту — это фото прошлого года. В 2027 зал больше, а хакатон длится сутки.</p></div>
- <div class="gal" id="gal">
-  <figure><img src="img/p0.webp" alt="Зал на открытии конференции"><figcaption>Открытие · 1 100 человек</figcaption></figure>
-  <figure><img src="img/p15.webp" alt="Микрофон на сцене"><figcaption>Lightning talks</figcaption></figure>
-  <figure><img src="img/p25.webp" alt="Аудитория во время доклада"><figcaption>Главный зал</figcaption></figure>
-  <figure><img src="img/p22.webp" alt="Разработчица за ноутбуком"><figcaption>Воркшопы</figcaption></figure>
-  <figure><img src="img/p20.webp" alt="Код на экране"><figcaption>Хакатон 24 ч</figcaption></figure>
-  <figure><img src="img/p7.webp" alt="Ряды кресел перед началом"><figcaption>09:00, за час до старта</figcaption></figure>
- </div>
+<section class="prog w" id="program" aria-labelledby="pg-h">
+  <div class="sec-h">
+    <h2 id="pg-h">Два дня по&nbsp;минутам</h2>
+    <p>Нажмите на&nbsp;доклад — он попадёт в&nbsp;вашу ветку. Выберете два в&nbsp;одно время — будет конфликт, решите, куда идти. Готовое расписание скачивается в&nbsp;календарь.</p>
+  </div>
+  <div class="pg-bar">
+    <div class="days" role="tablist" aria-label="День">
+      <button type="button" role="tab" id="d0" aria-selected="true" aria-controls="pgL">Суббота, 15 мая</button>
+      <button type="button" role="tab" id="d1" aria-selected="false" aria-controls="pgL">Воскресенье, 16 мая</button>
+    </div>
+    <label class="only"><input type="checkbox" id="only"> Только моя ветка</label>
+    <div class="legend"><span class="tag k-fe">frontend</span><span class="tag k-be">backend</span><span class="tag k-ai">ai</span></div>
+    <div class="pg-act"><span id="pgN">в ветке 0 докладов</span><button class="btn" type="button" id="ics" disabled>Скачать в календарь</button></div>
+  </div>
+  <div class="pg" id="pg">
+    <svg class="pg-svg" id="pgSvg" aria-hidden="true"></svg>
+    <ol class="pg-l" id="pgL" role="tabpanel" aria-labelledby="d0"></ol>
+  </div>
 </section>
 
-<section class="spk w" id="spk">
- <div class="sh"><div><p class="ey">Спикеры</p><h2 data-split>Люди, которые это строят</h2></div><p data-up>Никаких евангелистов — только инженеры с продакшеном за плечами. Нажмите на спикера, чтобы увидеть доклады.</p></div>
- <div class="sp-g" id="spg"></div>
+<section class="speak w" id="speakers" aria-labelledby="sp-h">
+  <div class="sec-h"><h2 id="sp-h">Спикеры</h2><p>Никаких евангелистов — только инженеры с&nbsp;продакшеном за&nbsp;плечами. Доклады можно добавлять в&nbsp;ветку прямо отсюда.</p></div>
+  <div class="sp-g" id="spG"></div>
 </section>
 
-<section class="pr" id="prog">
- <div class="pr-h"><div><p class="ey">Программа · листайте</p><h2>Два дня по минутам</h2></div><div class="pr-f" id="prf"></div></div>
- <div class="ph-l" id="phl"><b id="pht">15 мая · 09:30</b></div>
- <div class="tlw"><div class="tl" id="tl"></div></div>
+<section class="past w" id="past" aria-labelledby="ps-h">
+  <div class="sec-h"><h2 id="ps-h">Как это было в&nbsp;2026</h2><p>1 100 человек в&nbsp;одном зале. В&nbsp;2027 зал больше, а&nbsp;хакатон идёт сутки.</p></div>
+  <div class="ps-g">
+    <figure><img src="img/p0.webp" alt="Зал на открытии: люди подняли руки сердечком" loading="lazy"><figcaption>Открытие, 1 100 человек</figcaption></figure>
+    <figure><img src="img/p22.webp" alt="Ноутбук с кодом и телефон на столе" loading="lazy"><figcaption>Хакатон, третий час ночи</figcaption></figure>
+    <figure><img src="img/p15.webp" alt="Микрофон и пульт для подкаста" loading="lazy"><figcaption>Подкаст в прямом эфире</figcaption></figure>
+    <figure><img src="img/p7.webp" alt="Пустой зал с красными креслами и сценой" loading="lazy"><figcaption>Главный зал за час до старта</figcaption></figure>
+    <figure><img src="img/p25.webp" alt="Пустой зал для воркшопов" loading="lazy"><figcaption>Зал для воркшопов, 120 мест</figcaption></figure>
+  </div>
 </section>
 
-<section class="tx w" id="tix">
- <div class="sh"><div><p class="ey">Билеты</p><h2 data-split>Цена растёт волнами</h2></div><p data-up>Сейчас идёт вторая волна. Чем раньше — тем дешевле, а после 30 апреля билеты только на входе.</p></div>
- <div class="wv" id="wv"><div class="ps"><b>Early bird</b>до 31 декабря</div><div class="on"><b>Волна 2 · сейчас</b>до 28 февраля</div><div><b>Волна 3</b>до 30 апреля</div><div><b>На входе</b>+40%</div></div>
- <div class="tk-g" id="tkg"></div>
+<section class="tix w" id="tickets" aria-labelledby="tx-h">
+  <div class="sec-h"><h2 id="tx-h">Цена растёт с&nbsp;каждым релизом</h2><p>Чем раньше, тем дешевле. После 30 апреля билеты только на&nbsp;входе и&nbsp;на&nbsp;40% дороже.</p></div>
+  <div class="rel" id="rel"></div>
+  <div class="tx-g" id="txG">
+    <div class="bd-w">
+      <div class="badge" aria-label="Предпросмотр бейджа">
+        <div class="strap" aria-hidden="true">BDD/27</div>
+        <div class="card">
+          <p class="ev">Balkan Dev Days 2027</p>
+          <div class="bar" aria-hidden="true"></div>
+          <p class="nm" id="bNm">Ваше имя</p>
+          <div class="tr"><div><b id="bTr">Standard</b><small id="bMine">ветка пока пустая</small></div><svg viewBox="0 0 21 21" id="bQr" aria-hidden="true"></svg></div>
+        </div>
+      </div>
+      <form class="bd-f" id="bdF" novalidate>
+        <label>Имя на бейдже<input id="nmI" name="name" autocomplete="name" maxlength="28" placeholder="Например, Ана Јовановић"></label>
+        <label>Почта для билета<input id="emI" name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
+        <p class="err" id="bdE" hidden></p>
+        <button class="btn" type="submit" id="bdB">Оформить Standard за €0</button>
+        <p class="bd-ok" id="bdOk" tabindex="-1" hidden></p>
+      </form>
+    </div>
+  </div>
 </section>
 
-<section class="pt w">
- <div class="sh"><div><p class="ey">Партнёры</p><h2 data-split>С нами в 2027</h2></div><a class="btn o" href="#faq">Стать партнёром</a></div>
- <div class="pt-g"><div>NORDA</div><div>cloudbit</div><div>Lumen.ai</div><div>PAYDAN</div><div>Kraken Labs</div></div>
+<section class="part w" aria-labelledby="pt-h">
+  <div class="sec-h"><h2 id="pt-h">С нами в&nbsp;2027</h2><p>Стенд, доклад от&nbsp;компании и&nbsp;встреча с&nbsp;инженерами. <a class="ln" href="mailto:partners@bdd.example">Стать партнёром</a></p></div>
+  <div class="pt-l"><span>NORDA</span><span>cloudbit</span><span>Lumen.ai</span><span>PAYDAN</span><span>Kraken Labs</span></div>
 </section>
 
-<section class="fq w" id="faq">
- <div><p class="ey">FAQ</p><h2 data-split>Частые вопросы</h2></div>
- <div>
-  <details open><summary>На каком языке доклады?<i>+</i></summary><p>Основной язык — английский. Трек Frontend во второй день идёт на русском, для остальных докладов есть синхронные субтитры в приложении.</p></details>
-  <details><summary>Будут ли записи?<i>+</i></summary><p>Да, записи всех докладов доступны участникам с билетом Pro и Business через 2 недели после конференции.</p></details>
-  <details><summary>Можно ли вернуть билет?<i>+</i></summary><p>До 1 апреля — полный возврат. После — можно бесплатно переоформить билет на коллегу.</p></details>
-  <details><summary>Нужна ли виза в Сербию?<i>+</i></summary><p>Гражданам большинства стран СНГ виза не нужна для визита до 30 дней. Пришлём письмо-приглашение по запросу.</p></details>
-  <details><summary>Как стать партнёром?<i>+</i></summary><p>Напишите на partners@bdd.example — пришлём презентацию с пакетами: стенд, доклад от компании, нетворкинг с инженерами.</p></details>
- </div>
+<section class="faq w" id="faq" aria-labelledby="fq-h">
+  <div class="sec-h"><h2 id="fq-h">Вопросы перед поездкой</h2></div>
+  <details><summary>Нужна ли виза в&nbsp;Сербию?</summary><p>Гражданам большинства стран СНГ виза не&nbsp;нужна для визита до&nbsp;30 дней. Пришлём письмо-приглашение по&nbsp;запросу.</p></details>
+  <details><summary>На каком языке доклады?</summary><p>Основной язык — английский. Трек frontend во&nbsp;второй день идёт на&nbsp;русском, для остальных докладов есть синхронные субтитры в&nbsp;приложении.</p></details>
+  <details><summary>Будут ли записи?</summary><p>Да, записи всех докладов получат участники с&nbsp;билетом Pro и&nbsp;Business через две недели после конференции.</p></details>
+  <details><summary>Можно ли вернуть билет?</summary><p>До 1 апреля — полный возврат. После можно бесплатно переоформить билет на&nbsp;коллегу.</p></details>
+  <details><summary>Где жить?</summary><p>В Новом Белграде, рядом с&nbsp;Sava Centar: от&nbsp;€45 за&nbsp;ночь. Участникам скидка 15% в&nbsp;трёх отелях-партнёрах, коды придут вместе с&nbsp;билетом.</p></details>
+</section>
+
+<section class="go w" aria-labelledby="go-h">
+  <h2 id="go-h">Увидимся в&nbsp;Белграде</h2>
+  <p>Sava Centar, Милентија Поповића 9, Нови Београд. 15 мая, двери открываются в&nbsp;09:00, кофе уже будет.</p>
+  <a class="btn" href="#tickets">Купить билет</a>
 </section>
 </main>
-
-<footer class="ft">
- <div class="w">
-  <h2 data-split>Увидимся<br>в Белграде</h2>
-  <div class="ft-r"><p>Sava Centar, Милентија Поповића 9, Нови Београд. 15–16 мая 2027, двери открываются в 09:00.</p><a class="btn" href="#tix">Купить билет</a></div>
-  <div class="ft-b"><span>© 2026 Balkan Dev Days · Белград</span><span>Демо-проект студии noise. Мероприятие вымышленное.</span></div>
- </div>
-</footer>
-
-<div class="ov" id="ov"></div>
-<div class="md" id="md" role="dialog" aria-modal="true" aria-label="Спикер"></div>
-<aside class="ms" id="ms" aria-label="Моё расписание"></aside>
-<aside class="ck" id="ck" aria-label="Покупка билета"></aside>
-<div class="toast" id="toast" role="status"></div>
-
-<script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/SplitText.min.js"></script><script src="js/lenis.min.js"></script><script src="js/kit.js?v=4"></script>
-<script src="app.js?v=5"></script>
+<footer class="ft w"><span>© 2026 Balkan Dev Days, Белград</span><span>Демо-проект студии noise. Мероприятие вымышленное.</span><a href="mailto:hello@bdd.example">hello@bdd.example</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=10"></script>
 </body>
 </html>
